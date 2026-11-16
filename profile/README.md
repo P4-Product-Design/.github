@@ -35,6 +35,7 @@ Do the same update whenever a teammate announces a new plugin or version that yo
 
 | Plugin | What it does | Owner |
 |---|---|---|
+| [block-reskin](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/block-reskin) | Reskins a block copied from one brand UI kit into another, and scrubs other brands from partner kits. | Chance Chipman |
 | [design-audit](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/design-audit) | Audits a Figma design, live page, or email against page-type best practices and UX laws, then adds prioritized notes to Figma. | Chance Chipman |
 | [dev-handoff](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/dev-handoff) | Turns a Figma design into an engineer-ready handoff, with spec frames and Dev Mode annotations. | Chance Chipman |
 | [figma-to-optimizely](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/figma-to-optimizely) | Turns a Figma design into an Optimizely Web Experiment widget with a local preview. | Andy Ramos |
