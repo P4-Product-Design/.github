@@ -1,6 +1,6 @@
 # P4 Product Design
 
-Claude plugins for the P4 Product Design team: Figma-to-code, design audits, dev handoff, research, content, and product photos. Every plugin lives in one repo, **[claude-plugins](https://github.com/P4-Product-Design/claude-plugins)**, and installs from one marketplace.
+Claude plugins for the P4 Product Design team: Figma-to-code, design audits, dev handoff, research, content, paid page promo tracking, and product photos. Every plugin lives in one repo, **[claude-plugins](https://github.com/P4-Product-Design/claude-plugins)**, and installs from one marketplace.
 
 ## Install (one time, per person)
 
@@ -41,6 +41,7 @@ Do the same update whenever a teammate announces a new plugin or version that yo
 | [figma-to-optimizely](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/figma-to-optimizely) | Turns a Figma design into an Optimizely Web Experiment widget with a local preview. | Andy Ramos |
 | [figma-to-shopify-liquid](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/figma-to-shopify-liquid) | Converts a Figma design into a pixel-exact Shopify Liquid section or block. | Chance Chipman |
 | [p4-publisher](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/p4-publisher) | Adds your plugin or skill to the marketplace, or publishes an update. | Chance Chipman |
+| [paid-page-updates](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/paid-page-updates) | Checks paid pages for brand promo changes and logs updates to the sprint ticket and promo calendar. | Luke Roosa |
 | [product-block-gatherer](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/product-block-gatherer) | Fills product block data for Fortune Shop and NCOA Shop pages as a Word document. | Audrey McGlynn |
 | [qual-research-simulator](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/qual-research-simulator) | Runs a Figma design past data-grounded personas, like a simulated usability study. | Audrey McGlynn |
 | [swolverine-product-photos](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/swolverine-product-photos) | Turns raw Swolverine studio shots into website-ready product images. | Chance Chipman |
