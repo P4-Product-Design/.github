@@ -1,6 +1,6 @@
 # P4 Product Design
 
-Claude plugins for the P4 Product Design team: Figma-to-code, design audits, dev handoff, research, content, paid page promo tracking, and product photos. Every plugin lives in one repo, **[claude-plugins](https://github.com/P4-Product-Design/claude-plugins)**, and installs from one marketplace.
+Claude plugins for the P4 Product Design team: Figma-to-code, design audits, dev handoff, research, content, paid page promo tracking, Optimizely tests, and product photos. Every plugin lives in one repo, **[claude-plugins](https://github.com/P4-Product-Design/claude-plugins)**, and installs from one marketplace.
 
 ## Install (one time, per person)
 
@@ -40,6 +40,7 @@ Do the same update whenever a teammate announces a new plugin or version that yo
 | [dev-handoff](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/dev-handoff) | Turns a Figma design into an engineer-ready handoff, with spec frames and Dev Mode annotations. | Chance Chipman |
 | [figma-to-optimizely](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/figma-to-optimizely) | Turns a Figma design into an Optimizely Web Experiment widget with a local preview. | Andy Ramos |
 | [figma-to-shopify-liquid](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/figma-to-shopify-liquid) | Converts a Figma design into a pixel-exact Shopify Liquid section or block. | Chance Chipman |
+| [optimizely-tests](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/optimizely-tests) | Walks a PM through an Optimizely test from Plan to Close Out, with helpers for code, selectors and Slack posts. | Carter Rathur |
 | [p4-publisher](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/p4-publisher) | Adds your plugin or skill to the marketplace, or publishes an update. | Chance Chipman |
 | [paid-page-updates](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/paid-page-updates) | Checks paid pages for brand promo changes and logs updates to the sprint ticket and promo calendar. | Luke Roosa |
 | [product-block-gatherer](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/product-block-gatherer) | Fills product block data for Fortune Shop and NCOA Shop pages as a Word document. | Audrey McGlynn |
