@@ -36,7 +36,7 @@ Do the same update whenever a teammate announces a new plugin or version that yo
 | Plugin | What it does | Owner |
 |---|---|---|
 | [block-reskin](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/block-reskin) | Reskins a block copied from one brand UI kit into another, and scrubs other brands from partner kits. | Chance Chipman |
-| [design-audit](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/design-audit) | Audits a Figma design, live page, or email against page-type best practices and UX laws, then adds prioritized notes to Figma. | Chance Chipman |
+| [design-audit](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/design-audit) | Audits a Figma design, live page, local build, Claude artifact or email against best practices, UX laws, block research and past P4 tests, then adds prioritized, evidence-backed notes to Figma. | Chance Chipman |
 | [dev-handoff](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/dev-handoff) | Turns a Figma design into an engineer-ready handoff, with spec frames and Dev Mode annotations. | Chance Chipman |
 | [figma-to-optimizely](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/figma-to-optimizely) | Turns a Figma design into an Optimizely Web Experiment widget with a local preview. | Andy Ramos |
 | [figma-to-shopify-liquid](https://github.com/P4-Product-Design/claude-plugins/tree/main/plugins/figma-to-shopify-liquid) | Converts a Figma design into a pixel-exact Shopify Liquid section or block. | Chance Chipman |
